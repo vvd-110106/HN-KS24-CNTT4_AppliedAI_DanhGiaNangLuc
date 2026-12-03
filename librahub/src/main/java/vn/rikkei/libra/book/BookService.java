@@ -1,5 +1,6 @@
 package vn.rikkei.libra.book;
 
+import java.util.Locale;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
@@ -22,7 +23,7 @@ public class BookService {
         if (page < 0 || size < 1 || size > 50) {
             throw new BadRequestException("page phải >= 0, size từ 1 đến 50");
         }
-        String kw = keyword == null || keyword.isBlank() ? null : keyword.trim();
+        String kw = keyword == null || keyword.isBlank() ? null : keyword.trim().toLowerCase(Locale.ROOT);
         String g = genre == null || genre.isBlank() ? null : genre.trim().toUpperCase();
         return PageResponse.from(bookRepository.search(g, kw, PageRequest.of(page, size, Sort.by("id")))
                 .map(BookResponse::from));

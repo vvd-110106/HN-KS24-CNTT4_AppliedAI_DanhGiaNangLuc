@@ -1,10 +1,10 @@
 # Bài làm Applied AI
 
-Họ tên:
-Mã sinh viên:
-Lớp:
+Họ tên:Vũ Văn Đoàn
+Mã sinh viên:101023
+Lớp:CNTT4
 Repository:
-Công cụ AI đã dùng (ví dụ ChatGPT, Gemini, Claude, Copilot):
+Công cụ AI đã dùng (ví dụ ChatGPT, Gemini, Claude, Copilot):Antigravity,Claude
 
 ## 1. Nhật ký dùng AI (Mục 4.4 – tối thiểu 5 dòng, mỗi dòng đủ 4 cột)
 
